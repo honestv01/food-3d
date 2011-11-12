@@ -11,4 +11,3 @@ require [
   'order!libs/backbone'
 ], (App) ->
   app = new App()
-  ThreeNodes.App = App
