@@ -7,6 +7,8 @@ require.config
     use: "libs/require/use"
     text: "libs/require/text"
     order: "libs/require/order"
+    cs: "libs/require/cs"
+    CoffeeScript: "libs/coffee-script"
   use:
     'Underscore':
       attach: "_"
@@ -18,7 +20,7 @@ require.config
       attach: "jQuery"
 
 require [
-  'threenodes/App',
+  'cs!threenodes/App',
 ], (App) ->
   "use strict"
   
