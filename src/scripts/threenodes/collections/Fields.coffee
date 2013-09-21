@@ -3,7 +3,7 @@ define (require) ->
   _ = require 'Underscore'
   Backbone = require 'Backbone'
 
-  require 'cs!threenodes/models/Field'
+  require 'cs!../models/Field'
 
   ### Fields Collection ###
 
